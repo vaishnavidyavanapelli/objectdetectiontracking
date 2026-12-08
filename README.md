@@ -10,7 +10,7 @@ A beginner-friendly internship project using **YOLOv8**, **OpenCV**, and **ByteT
 - Optional saving of annotated video
 
 ## 1. Requirements
-- Python 3.9 or newer
+- Python 3.9 or newer 
 - Webcam (for live camera mode), or an MP4/video file
 - Internet connection on first run to download the pretrained YOLO weights
 
