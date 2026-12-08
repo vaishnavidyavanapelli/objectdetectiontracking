@@ -64,9 +64,5 @@ python object_tracking.py --model yolov8s.pt
 - **Slow performance:** Use the default `yolov8n.pt`, reduce video resolution, or use a computer with a supported GPU.
 - **No tracking IDs:** Ensure multiple consecutive frames are being processed; tracking IDs are assigned when the tracker associates detections.
 
-## Internship submission note
-Include your own screenshots of the program running and, if possible, a short recorded output video. The ZIP does not include pretrained model weights or a sample video; model weights are downloaded automatically on first run, and you can supply your own video file.
-
-
 ## Included sample video
 The ZIP includes `input_video.mp4`, a short synthetic animated street scene. It is provided to test that the program can open and process a local MP4 file. Because it is computer-generated with simple shapes rather than real camera footage, YOLO may not reliably recognize its drawn figures as people or vehicles. For convincing detection results, test with your webcam or a real-world video.
