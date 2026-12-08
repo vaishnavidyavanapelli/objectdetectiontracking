@@ -1,6 +1,7 @@
 # Real-Time Object Detection and Tracking
 
 A beginner-friendly internship project using **YOLOv8**, **OpenCV**, and **ByteTrack**.
+Object Detection and Tracking is a computer vision project that identifies and tracks multiple objects in real time using artificial intelligence and deep learning. This project uses YOLOv8 for object detection, OpenCV for video processing, and ByteTrack for tracking objects across video frames with unique IDs. It supports both webcam input and pre-recorded video files and can be applied to surveillance, traffic monitoring, and security systems.
 
 ## Features
 - Live webcam input or a saved video file
